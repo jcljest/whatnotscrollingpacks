@@ -1,0 +1,5 @@
+{
+  "name": "Whatnot Pack Showcase",
+  "description": "A high-performance horizontal scroller for showcasing MTG packs on streams. Features AI-powered sales pitch generation and OBS-friendly controls.",
+  "requestFramePermissions": []
+}
